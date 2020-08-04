@@ -1,1 +1,1 @@
-Welcome to the actions wiki!
+* [API endpoints](https://github.com/macedonga/actions/wiki/API-endpoints)
